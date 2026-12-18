@@ -23,3 +23,4 @@ dist/
 # Tep rac do he dieu hanh tu dong tao
 .DS_Store
 Thumbs.db
+secrets.txt
