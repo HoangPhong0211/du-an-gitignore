@@ -26,3 +26,4 @@ Thumbs.db
 secrets.txt
 logs/*.log
 !logs/keep.log
+config.json
