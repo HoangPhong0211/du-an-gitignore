@@ -1,0 +1,15 @@
+﻿=== Kiem tra git check-ignore -v ===
+.gitignore:2:*.log	app.log
+.gitignore:19:.env	.env
+.gitignore:26:secrets.txt	secrets.txt
+.gitignore:29:config.json	config.json
+.gitignore:27:logs/*.log	logs/error.log
+.gitignore:27:logs/*.log	logs/access.log
+
+=== Lich su commit ===
+0890c93 Untrack config.json and update .gitignore
+334e1f7 Add config.json
+da8c4be Cau hinh bo qua logs/*.log tru keep.log
+25d99a9 Huy theo doi secrets.txt va cap nhat .gitignore
+4d62907 Lo commit tep secrets vao he thong
+ef806da Khoi tao du an va cau hinh .gitignore
